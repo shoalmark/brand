@@ -14,14 +14,39 @@ be used is in [Using the marks](#using-the-marks).
 | `clearspace/` | `shoalmark-clearspace-and-sizes.png`, the clear space and the smallest sizes | see [Clear space and smallest sizes](#clear-space-and-smallest-sizes) |
 | `avatars/` | the bot faces: the seven app faces, one face for each agent seat, and the organisation's face, as SVG and PNG at 1024 px, and a sheet of all twenty | an avatar for an app, a seat or the organisation: see [The bot faces](#the-bot-faces) |
 | `people/` | the profile picture of @holgo99, the Owner, at 400, 800 and 1200 px; the five people icons, plain and lit, as SVG and as PNG at 20, 200 and 400 px for dark and light grounds, and a sheet of all five | the Owner's profile picture, and beside a quote or an article; the icons wherever a page shows people beside the bots: see [The profile picture](#the-profile-picture) and [The people icons](#the-people-icons) |
-| `social/` | the profile header, the repository card and the link previews | see [Social images](#social-images) |
+| `social/` | the brand's and a founder's profile headers, a profile cover, the link preview and the repository card | see [Social images](#social-images) |
+| `fonts/` | the two open fonts the social SVGs name, Inter and IBM Plex Mono, with their licences | opening a social SVG with its type |
 
 The logo files are named `shoalmark-<part>-<variant>.<ext>`, for example `shoalmark-lockup-dark-1606.png`. Their SVGs
 need no font: the letters are outlines. `kit-contact-sheet.png` shows every logo file at a glance.
 
 ## Colours
 
-The colours come from the shoalmark theme, as its light and dark tokens give them.
+shoalmark's colours are Direction B's, as the site's stylesheet (site round 3c, `css/site3.css`, filed in the shoalmark
+org repository at commit `fb0c6fc6`) holds them: warm paper in a light setting, a continuous dark in a dark one, the
+film's dark for the hero, the top bar and the footer in every setting, mint for checked work and the first step, and
+pink only for what waits for a person.
+
+| Name | Token | Value | Where |
+|---|---|---|---|
+| the film | `--film` | `#05090d` | the hero, the top bar and the footer, in every setting; the bot faces' ground |
+| the wall | `--wall` | `#07111b` | the reading body's ground, dark |
+| the page | `--page` | `#0d1720` | a raised dark ground |
+| the card | `--card`, `--card2` | `#132536`, `#15293d` | cards on the dark |
+| the light ink | `--i1` | `#d9e4ec` | text on the dark; `--i2` and `--i3` are it at 76 % and 58 % |
+| the paper | `--paper` | `#f8f4e3` | the reading body's ground, light: warm paper |
+| the sheet | `--sheet` | `#fbfbf7` | cards on the paper |
+| the ink | `--ink` | `#10202e` | text on the paper; `--ink2` and `--ink3` are it at 78 % and 64 % |
+| mint | `--go` (dark), `--go-l` (light) | `#4fd1a1`, `#17734f` | checked work and the first step; text on mint: `--on-go` `#0d1720` |
+| pink | `--owed` (dark), `--owed-l` (light) | `#ee92d4`, `#a0156e` | only what waits for a person |
+| the Pricke's green | `--pricke` | `#bccd8f` | the Pricke |
+| sand | `--sand` | `#f1e1b0` | quotes on the dark; the highlight on the paper |
+| help | `--help` | `#8fb9f3` | help and hints |
+
+### The frozen tracker's colours
+
+These are the old shoalmark theme's light and dark tokens. They stay the frozen tracker's (tracker.shoalmark.tools),
+and the logo files keep the colours they are drawn in; for new work, use Direction B's above.
 
 | Name | Token | Light | Dark | Where |
 |---|---|---|---|---|
@@ -38,15 +63,17 @@ For one colour, use black (`#1a1a1a`) on light grounds and white (`#ffffff`) on 
 
 **The wordmark's face** is IBM Plex Mono at weight 600, © 2017 IBM Corp., under the SIL Open Font License 1.1.
 - The logo SVGs carry it as outlines, so they need no font.
-- The SVGs in `social/` embed the font itself, so its licence travels with them, in `OFL-IBM-Plex-Mono.txt` at this
-  repository's root.
+- Its licence is in `OFL-IBM-Plex-Mono.txt` at this repository's root.
+- The SVGs in `social/` name their fonts, Inter and IBM Plex Mono, by path in `fonts/`, where their licences
+  (`LICENSE-sans.txt`, `LICENSE-mono.txt`, both the SIL Open Font License 1.1) stand beside them.
 
 ## Writing the name
 
 - **shoalmark,** always lowercase, even at the start of a sentence.
 - **shoalmark.tools** for the family of building blocks, and for the site.
-- **The blocks,** as written: ⌜skills⌟ and ⌜hail/1⌟, or plain `skills` and `hail/1` where the corner marks can't be
-  set. The "/1" is part of hail's name, not a version.
+- **The blocks,** as written: ⌜skills⌟ and ⌜hail⌟, or plain `skills` and `hail` where the corner marks can't be set.
+- **hail,** always lowercase, is the protocol: no "/1" and no number in its name.
+- **hail v0.2.0** is the release: give the version only where the release is meant.
 
 ## Clear space and smallest sizes
 
@@ -136,15 +163,17 @@ article about shoalmark, credited as @holgo99.
 
 ## Social images
 
-`social/` holds shoalmark's images for profiles and link previews. Each SVG is the source, and the PNG or JPEG beside
-it is its export. Its own README gives the details.
+`social/` holds shoalmark's images for profiles and link previews, in Direction B: Forma's headers and cover, and
+Visual 5, the site's share card, as the link preview and the repository card. Each header's SVG is its source, and the
+PNG beside it is its export. Its own README gives the safe zones, the sources and the alt text.
 
 | Files | Size | Use |
 |---|---|---|
-| `profile-header.svg`, `.jpg`, `.png` | 1500 × 500 (3 : 1) | a profile's header |
-| `profile-header-shoalmark_tools.svg`, `.jpg`, `.png` | 1500 × 500 (3 : 1) | the header of @shoalmark_tools on X. Alt text: shoalmark's profile header. At the top left, the wordmark: lowercase shoalmark with the Pricke in the Watt's green. Under it, in the land's sand: "the trust fall written out". On the right, a strip of the landing's own chart, the record of 9 October 2026, its wreck sprites standing where the page draws them, fading into the dark. At the bottom right: shoalmark.tools. |
-| `repository-card.svg`, `.png` | 1280 × 640 (2 : 1) | a repository's social preview |
-| `link-preview-en.svg`, `.png`; `link-preview-de.svg`, `.png` | 1200 × 630 | the site's link preview, in English and in German |
+| `header-brand.svg`, `-1500x500.png` | 1500 × 500 (3 : 1) | the brand's profile header, for shoalmark's own accounts |
+| `header-founder.svg`, `-1500x500.png` | 1500 × 500 (3 : 1) | a founder's profile header: no name and no handle in it |
+| `cover.svg`, `-1584x396.png` | 1584 × 396 (4 : 1) | a person's profile cover on a professional network |
+| `link-preview-1200x630.png` | 1200 × 630 | the site's link preview |
+| `repository-card-1200x630.png` | 1200 × 630 | a repository's social preview |
 
 ## Describing shoalmark
 

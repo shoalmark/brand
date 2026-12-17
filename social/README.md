@@ -1,28 +1,42 @@
 # Social images
 
-shoalmark's images for profiles and link previews, made of the site's own parts. **Each SVG is the source**; the PNG or
-JPEG beside it is its export.
+shoalmark's images for profiles and link previews, in Direction B. The headers and the cover are Forma's kit; the link
+preview and the repository card are Visual 5, the site's share card.
 
 | Files | Size | Use |
 |---|---|---|
-| `profile-header.svg`, `.jpg` (in use), `.png` | 1500 × 500 (3 : 1) | a profile's header |
-| `profile-header-shoalmark_tools.svg`, `.jpg`, `.png` | 1500 × 500 (3 : 1) | the header of @shoalmark_tools on X. Alt text: shoalmark's profile header. At the top left, the wordmark: lowercase shoalmark with the Pricke in the Watt's green. Under it, in the land's sand: "the trust fall written out". On the right, a strip of the landing's own chart, the record of 9 October 2026, its wreck sprites standing where the page draws them, fading into the dark. At the bottom right: shoalmark.tools. |
-| `repository-card.svg`, `.png` | 1280 × 640 (2 : 1) | the repository's social preview |
-| `link-preview-en.svg`, `.png`; `link-preview-de.svg`, `.png` | 1200 × 630 | the site's link preview, English and German; the site serves them as `assets/preview.png` and `preview-de.png` |
+| `header-brand.svg`, `header-brand-1500x500.png` | 1500 × 500 (3 : 1) | the brand's profile header |
+| `header-founder.svg`, `header-founder-1500x500.png` | 1500 × 500 (3 : 1) | a founder's profile header: no name and no handle in it |
+| `cover.svg`, `cover-1584x396.png` | 1584 × 396 (4 : 1) | a person's profile cover on a professional network |
+| `safe-zones/*.png` | the same | each header with the zones it keeps clear drawn over it, for checking |
+| `link-preview-1200x630.png` | 1200 × 630 | the site's link preview |
+| `repository-card-1200x630.png` | 1200 × 630 | a repository's social preview |
 
-- **The wordmark:** the landing hero's lockup, lowercase *shoalmark* with the Pricke in the Watt's green (`#bccd8f`),
-  and the hero's two shadows.
-- **The words:** *A workbench for your agents.* in the Watt's green, the agents' colour, and *Your decisions on record.*
-  in the land's sand (`#e8d4a0`), the person's: the landing's two players. The German cards say *Eine Werkbank für deine
-  Agenten.* / *Deine Entscheidungen belegt.* Then shoalmark.tools, in the drying line's green (`#b8c98c`).
-- **The chart:** a strip of the landing's own chart, its canvases exported as the page draws them, at the page's own
-  scale (4 px a chart pixel). The wreck sprites stand where the page draws them, in the key's colours. The header shows
-  the record of 9 October 2026, and the cards the record of 21 October 2026: pictures of the chart, not counts.
-- **Safe zones:** every word stands inside the band a profile header's crop keeps, clear of the profile photo, and on the
-  repository card inside its 80 px border.
-- **The font:** each SVG embeds `docs/assets/fonts/IBM-Plex-Mono-normal-600-latin.woff2` byte for byte, © 2017 IBM
-  Corp., under the SIL Open Font License 1.1, as `docs/assets/fonts/ibmplexmono-OFL.txt` gives it.
-- **Export:** a browser engine that reads WOFF2 in SVG renders each SVG at its size; these were WebKit's. The profile
-  header's JPEG is quality 100 without chroma subsampling, so the pixel art keeps its colours.
+- **Sources.** Each header's SVG is its source; the PNG beside it is its export, drawn by a browser engine from that
+  SVG. The link preview and the repository card are the same picture, Visual 5; its source is a page of site round 3c
+  (`visuals/visual-5-share-card.html` with the site's stylesheet), which stays in the shoalmark org repository.
+- **Safe zones.** The profile picture sits over each header's lower left; every word and mark stands clear of it (the
+  dashed circle in `safe-zones/`: on the 3 : 1 headers, centre 205, 470, radius 215; on the 4 : 1 cover, centre 260,
+  380, radius 225) and inside the band a network keeps when it crops (3 : 1: 60 to 440 px from the top; 4 : 1: 90 to
+  1494 px from the left). These are the kit's reading of the networks' layouts: look at each in the network's own
+  preview before it goes up.
+- **The words** are the site's: *Give agents the work. Keep the decision.*, with the pink line under the decision;
+  hail, *the open protocol for people and agents*; and shoalmark.tools. The founder's header adds the film's title and
+  its hour, *The night shift*, *23:14*; the cover adds the site's line *Every hand-off leaves a record of who asked,
+  what was checked, and who decides.* The headers and the cover carry no release number; the share card names the
+  release, hail v0.2.0.
+- **Type.** The headers' SVGs name their two open fonts by path, `../fonts/sans.ttf` (Inter) and
+  `../fonts/mono-400.woff2`, `mono-600.woff2` (IBM Plex Mono), with their licences beside them in `fonts/` at this
+  repository's root; open an SVG from this folder for its type to show. The PNGs need no font.
+- **The Pricke** stands in them as `mark/` draws it, in pixels.
+- **These are copies.** The headers, the cover and their safe zones match, byte for byte, Forma's kit filed in the
+  shoalmark org repository at commit `f7f242a4`, in `go-to-market/p2bg9r/site-r3/track-a/site-r3/brand/social/`;
+  the link preview and the repository card match `site3c-visual-5-share-card-1200x630.png` at commit `fb0c6fc6`, in
+  `go-to-market/p2bg9r/site-r3c/track-a/site-r3c/visuals/`. Check a copy against its source by its sha256.
 
-They carry no figure and no release number, so nothing on them goes stale; the chart is a picture of the record on the dates above.
+## Alt text
+
+- `header-brand`: shoalmark's profile header: on a near-black ground, the Pricke and the wordmark shoalmark at the top left; at the right, "hail · the open protocol for people and agents", then "Give agents the work. Keep the decision." with a pink line under the second sentence; shoalmark.tools at the bottom right.
+- `header-founder`: A founder's profile header: the top on a near-black ground, "The night shift" and the hour 23:14 in large type, "hail · shoalmark.tools" at its right; below, on warm paper, "Give agents the work. Keep the decision."
+- `cover`: A profile cover on warm paper: "hail · the open protocol for people and agents", "Give agents the work. Keep the decision.", "Every hand-off leaves a record of who asked, what was checked, and who decides.", and shoalmark.tools with the Pricke at the bottom right.
+- `link-preview`, `repository-card`: shoalmark's share card: on a near-black ground, the Pricke and the wordmark shoalmark at the top left; "hail v0.2.0 · the open protocol for people and agents"; "Give agents the work. Keep the decision." with a pink line under the second sentence; shoalmark.tools at the bottom left.
