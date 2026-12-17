@@ -8,8 +8,8 @@ be used is in [Using the marks](#using-the-marks).
 
 | Folder | Holds | Take it for |
 |---|---|---|
-| `mark/` | the Pricke alone, shoalmark's mark: a light version and a dark one (for light and for dark grounds), black and white, as SVG, and PNG at 64 to 1024 px; and a square tile, the green Pricke (`#bccd8f`) on the dark ground, at 512 and 1024 px | **a listing's square icon:** the tile. **An icon on your own ground:** the light mark on white and light pages, the dark mark on dark pages, or black or white |
-| `lockup/` | the Pricke with the wordmark *shoalmark*: a light version and a dark one, and in one colour, black or white, as SVG, and PNG 876 and 1606 px wide; and `lockup-hero`, with the landing's two shadows, for dark grounds | **a page on white or light:** the light lockup. **A dark page:** the dark lockup. **Print in one colour:** black or white |
+| `mark/` | the Pricke alone, shoalmark's mark: a light version and a dark one (for light and for dark grounds), black and white, as SVG, and PNG at 64 to 1024 px; and a square tile, the green Pricke (`#bccd8f`) on the dark ground, at 512 and 1024 px; and `mark/small/`, the pixel Pricke drawn for 16 and 32 px, light (`#526214`) and green (`#bccd8f`), as SVG and PNG, with a sheet that compares it with the marks of today at those sizes | **a listing's square icon:** the tile. **An icon on your own ground:** the light mark on white and light pages, the dark mark on dark pages, or black or white |
+| `lockup/` | the Pricke with the wordmark *shoalmark*: a light version and a dark one, and in one colour, black or white, as SVG, and PNG 876 and 1606 px wide; and the hero lockups, `lockup-hero-light` and `lockup-hero-dark`, the lockup with the tagline *Give agents the work. Keep the decision.* under it, in Direction B, for light and for dark grounds, as SVG, and PNG 876 and 1606 px wide | **a page on white or light:** the light lockup. **A dark page:** the dark lockup. **Print in one colour:** black or white. **The hero lockup:** `lockup-hero-light` on light grounds, `lockup-hero-dark` on dark ones |
 | `wordmark/` | the word *shoalmark* alone, light and dark, and black and white, as SVG, and PNG 660 and 1210 px wide | as the lockup: light on light grounds, dark on dark ones |
 | `clearspace/` | `shoalmark-clearspace-and-sizes.png`, the clear space and the smallest sizes | see [Clear space and smallest sizes](#clear-space-and-smallest-sizes) |
 | `avatars/` | the bot faces: the seven app faces, one face for each agent seat, and the organisation's face, as SVG and PNG at 1024 px, and a sheet of all twenty | an avatar for an app, a seat or the organisation: see [The bot faces](#the-bot-faces) |
@@ -79,6 +79,7 @@ For one colour, use black (`#1a1a1a`) on light grounds and white (`#ffffff`) on 
 
 - **Leave 8 Pricke units of clear space round every file.** `clearspace/shoalmark-clearspace-and-sizes.png` draws it,
   with the smallest size each file stays sharp at.
+- **At 16 and 32 px,** use `mark/small/`: there the pixel Pricke is drawn on its own grid, one pixel to a unit at 16 px and two at 32 px, so every pixel lands whole.
 - **The Pricke is a 16-unit pixel drawing.** Scale it only by whole multiples of its grid, as the PNGs are.
 
 ## Please don't
