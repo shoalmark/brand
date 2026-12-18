@@ -22,8 +22,7 @@ need no font: the letters are outlines. `kit-contact-sheet.png` shows every logo
 
 ## Colours
 
-shoalmark's colours are Direction B's, as the site's stylesheet (site round 3c, `css/site3.css`, filed in the shoalmark
-org repository at commit `fb0c6fc6`) holds them: warm paper in a light setting, a continuous dark in a dark one, the
+shoalmark's colours are Direction B's, matching the `shoalmark.tools` stylesheet (`css/site3.css`): warm paper in a light setting, a continuous dark in a dark one, the
 film's dark for the hero, the top bar and the footer in every setting, mint for checked work and the first step, and
 pink only for what waits for a person.
 
@@ -125,9 +124,7 @@ the pixel seat icons that `seats/` held. **Each SVG is the source**; the PNG bes
 | `brand-comms.go-to-market` | Ink | go-to-market | `#e0897f` |
 
 - **For an avatar,** take the `-1024.png` and let the network scale it down; the faces carry no type.
-- **These are copies.** Every file matches, byte for byte, the avatar pack filed in the shoalmark org repository at
-  commit `f7f242a4`, in `go-to-market/p2bg9r/site-r3/track-a/site-r3/brand/avatars/` (the sheet from its `sheets/`),
-  which stays their source, with the alt text for each face. Check a copy against it by its sha256.
+- **Source files.** Each SVG in `avatars/` is the source for its companion `-1024.png` export.
 
 ## The people icons
 

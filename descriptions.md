@@ -1,32 +1,28 @@
 # Describing shoalmark
 
-Ready to paste. Each is true of what a reader can open today:
-- the shoalmark workbench, which runs today;
-- ⌜skills⌟, which is ready to use;
-- ⌜hail/1⌟, a first edition whose tools come next.
+Ready to paste. Each description matches what a reader can open and verify today:
+- **`hail v0.2.0`** (`hail/2-draft`, rules-version 1): the open protocol specification, conformance vectors, Lean 4 proofs, compiled `hail` CLI (`0.2.0`), and agent skills;
+- **`shoalmark/skills`** (`v2.0.0`): eleven agent skills across two plugins (`hail` `2.0.0` and `shoalmark` `2.0.0`);
+- **`shoalmark`** (`v0.20.3`): the earlier Markdown work-item tracker, maintained as-is while new work goes to `hail`.
 
-The planned blocks are named only as planned.
+## One line (74 characters)
 
-## One line (72 characters)
+> Give agents the work. Keep the decision. Open agent coordination over Git.
 
-> Building blocks for builders who run agents; the final word stays yours.
+## Short (54 words)
 
-## Short (51 words)
+> shoalmark builds **hail**, an open protocol, deterministic CLI, and set of agent skills for people and AI agents to
+> coordinate through plain text in a separate Git record. No signing keys are required to start, no dedicated server is
+> required, and every hand-off, check, and human decision stays inspectable. The final word stays yours.
 
-> shoalmark.tools is a family of building blocks for builders who run agents. Each stands alone in your own repository
-> and composes with the others when you choose. The shoalmark workbench runs today; ⌜skills⌟ is ready to use and
-> ⌜hail/1⌟ to read. The agents do the work; the final word stays yours.
+## Long (108 words)
 
-## Long (102 words)
-
-> shoalmark.tools is a family of building blocks for builders who run agents. Each stands alone in your own repository
-> and composes with the others, when you choose, through plain files in git. The shoalmark workbench runs today: work
-> items in Markdown, your answers as your own commits, and a board that puts what waits for you first. ⌜skills⌟ holds
-> procedures agents run to find drift and prune stale prose. ⌜hail/1⌟, the protocol by which agent seats message each
-> other, is a first edition; its tools come next. ⌜chart/1⌟ and ⌜tracker/1⌟ are planned. The agents do the work; the
-> final word stays yours.
-
-**Where the corner marks can't be set,** write `skills`, `hail/1`, `chart/1` and `tracker/1`.
+> shoalmark builds **hail** (`v0.2.0`, `hail/2-draft`), an open protocol, deterministic command-line tool, and set of
+> agent skills for people and AI agents working across tools and machines. Every hand-off, review, and human decision
+> lives as a plain-text file in a separate Git record — no files, commits, or hooks are added to your project during
+> setup, and no signing keys are required to start. Protocol checks, authority rules, and record replay run outside the
+> model in the `hail` CLI (compiled binaries; CLI source is not public). The specification, 786 conformance cases,
+> Lean 4 proofs (150 theorems, 616 of 786 cases), and agent skills are public under `Apache-2.0 OR MIT`.
 
 ## Links
 
@@ -35,20 +31,21 @@ The planned blocks are named only as planned.
 | The site | https://shoalmark.tools |
 | The blog | https://shoalmark.tools/blog/ |
 | The organization | https://github.com/shoalmark |
-| shoalmark, the workbench | https://github.com/shoalmark/shoalmark |
-| ⌜skills⌟ | https://github.com/shoalmark/skills |
-| ⌜hail/1⌟ | https://github.com/shoalmark/hail |
+| `hail` protocol specification | https://github.com/shoalmark/hail |
+| `hail` CLI releases & binaries | https://github.com/shoalmark/hail-releases |
+| `shoalmark/skills` (`v2.0.0`) | https://github.com/shoalmark/skills |
+| `hail` conformance vectors | https://github.com/shoalmark/hail-vectors |
+| `hail` Lean 4 proofs & oracle | https://github.com/shoalmark/hail-proofs |
+| Earlier `shoalmark` tracker (`v0.20.3`) | https://github.com/shoalmark/shoalmark |
 | This press kit | https://github.com/shoalmark/brand |
 
-**Where each claim is shown in public:**
+## Where each claim is shown in public
 
 | Claim | Shown in |
 |---|---|
-| building blocks; stands alone, composes when you choose; the final word stays yours | the organization's description and profile README |
-| through plain files in git | the profile README |
-| the workbench: work items in Markdown, your answers as your own commits, a board that puts what waits for you first | the shoalmark About line, and the start page ("your decisions go into it as your own commits") |
-| ⌜skills⌟: find drift, prune stale prose; ready to use | the skills About line and README (`v1.0.0`, installable) |
-| ⌜hail/1⌟: first edition, tools next | the hail README and the profile README |
-| ⌜chart/1⌟ and ⌜tracker/1⌟ planned | the organization's hero caption, as settled |
-
-The long version says "your answers as your own commits", not "signed commits": signing is something you turn on.
+| Give agents the work. Keep the decision. | `shoalmark.tools` hero and organization lockup |
+| No signing keys required to start; separate Git record; opt-in cryptographic signing | `shoalmark.tools`, `shoalmark/hail` README, `shoalmark/skills` README |
+| Protocol checks, authority rules, and replay run deterministically outside the model in the `hail` CLI | `shoalmark.tools`, `shoalmark/hail` README and `llms.txt`, organization profile README |
+| Enforcement boundary: `hail` checks authority against its record; repo permissions, keys, and deploy controls enforce actions outside it | `shoalmark.tools`, `shoalmark/hail` README, `shoalmark/skills` README |
+| 786 record cases; 150 Lean 4 theorems; 616 of 786 cases held by the Lean oracle (23 rules unmodelled; `hail/2-draft` not locked) | `shoalmark/hail`, `shoalmark/hail-vectors`, `shoalmark/hail-proofs` |
+| `Apache-2.0 OR MIT` on spec, vectors, proofs, and skills; `hail` CLI binaries notarized on macOS, unsigned on Linux/Windows, CLI source not public | `shoalmark/hail-releases`, `shoalmark/hail`, `shoalmark/skills`, organization profile README |
