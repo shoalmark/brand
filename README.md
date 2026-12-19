@@ -79,7 +79,8 @@ For one colour, use black (`#1a1a1a`) on light grounds and white (`#ffffff`) on 
 - **Leave 8 Pricke units of clear space round every file.** `clearspace/shoalmark-clearspace-and-sizes.png` draws it,
   with the smallest size each file stays sharp at.
 - **At 16 and 32 px,** use `mark/small/`: there the pixel Pricke is drawn on its own grid, one pixel to a unit at 16 px and two at 32 px, so every pixel lands whole.
-- **The Pricke is a 16-unit pixel drawing.** Scale it only by whole multiples of its grid, as the PNGs are.
+- **The Pricke is a 16-unit pixel drawing.** The large drawing's point sits on a half unit, so scale it by even multiples
+  of its grid, as the mark's PNGs are; `mark/small/` keeps whole units.
 
 ## Please don't
 

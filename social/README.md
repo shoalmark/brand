@@ -14,7 +14,7 @@ preview and the repository card are Visual 5, the site's share card.
 
 - **Sources.** Each header's SVG is its source; the PNG beside it is its export, drawn by a browser engine from that
   SVG. The link preview and the repository card are the same picture, Visual 5; its source is a page of site round 3c
-  (`visuals/visual-5-share-card.html` with the site's stylesheet), which stays in the shoalmark org repository.
+  (`visuals/visual-5-share-card.html` with the site's stylesheet), not published here.
 - **Safe zones.** The profile picture sits over each header's lower left; every word and mark stands clear of it (the
   dashed circle in `safe-zones/`: on the 3 : 1 headers, centre 205, 470, radius 215; on the 4 : 1 cover, centre 260,
   380, radius 225) and inside the band a network keeps when it crops (3 : 1: 60 to 440 px from the top; 4 : 1: 90 to
@@ -29,10 +29,9 @@ preview and the repository card are Visual 5, the site's share card.
   `../fonts/mono-400.woff2`, `mono-600.woff2` (IBM Plex Mono), with their licences beside them in `fonts/` at this
   repository's root; open an SVG from this folder for its type to show. The PNGs need no font.
 - **The Pricke** stands in them as `mark/` draws it, in pixels.
-- **These are copies.** The headers, the cover and their safe zones match, byte for byte, Forma's kit filed in the
-  shoalmark org repository at commit `f7f242a4`, in `go-to-market/p2bg9r/site-r3/track-a/site-r3/brand/social/`;
-  the link preview and the repository card match `site3c-visual-5-share-card-1200x630.png` at commit `fb0c6fc6`, in
-  `go-to-market/p2bg9r/site-r3c/track-a/site-r3c/visuals/`. Check a copy against its source by its sha256.
+- **Redrawn.** On 19 Dec 2026 the large Pricke in both headers, their safe zones, the link preview and the repository
+  card was redrawn as `mark/` now draws it (the inner branches one step shorter); every other pixel stays. The cover is as
+  it was.
 
 ## Alt text
 
