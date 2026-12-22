@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>shoalmark · bot face animations verification sheet (31 faces × 9 canonical states)</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&display=swap');
+  :root {
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --bg: #05090d;
+    --wall: #07111b;
+    --surface: #0d1720;
+    --tile-night: #15293d;
+    --ink: #d9e4ec;
+    --muted: #8ea3b5;
+    --border: #1e3346;
+    --pricke: #bccd8f;
+    --mint: #4fd1a1;
+    --pink: #ee92d4;
+    --sand: #f1e1b0;
+    --err: #d9534f;
+  }
+  [data-theme="light"] {
+    --bg: #fbfbf7;
+    --wall: #f8f4e3;
+    --surface: #ffffff;
+    --ink: #10202e;
+    --muted: #4b5d6c;
+    --border: #d8d4c3;
+    --pricke: #526214;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 20px 24px 40px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-weight: 500;
+    font-size: 11.5px;
+    line-height: 1.45;
+  }
+  header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 16px;
+  }
+  h1 {
+    margin: 0 0 5px;
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .sub {
+    color: var(--muted);
+    font-size: 11px;
+    max-width: 820px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: 10.5px;
+    font-weight: 600;
+    margin-right: 6px;
+  }
+  .badge-pricke { border-color: var(--pricke); color: var(--pricke); }
+  .badge-pink { border-color: var(--pink); color: var(--pink); }
+  .badge-mint { border-color: var(--mint); color: var(--mint); }
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    padding: 10px 12px;
+    background: var(--wall);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    margin-bottom: 18px;
+  }
+  .ctrl-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    padding-right: 10px;
+    border-right: 1px solid var(--border);
+  }
+  .ctrl-group:last-child { border-right: none; padding-right: 0; }
+  .ctrl-label {
+    color: var(--muted);
+    font-size: 10.5px;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+  button {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 5px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  button.active {
+    border-color: var(--pricke);
+    background: var(--pricke);
+    color: #05090d;
+  }
+  [data-theme="light"] button.active { color: #fbfbf7; }
+  section { margin-bottom: 22px; }
+  h2 {
+    font-size: 12.5px;
+    font-weight: 600;
+    margin: 0 0 8px;
+    color: var(--pricke);
+  }
+  .legend-grid {
+    display: grid;
+    grid-template-columns: repeat(9, 1fr);
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .legend-card {
+    background: var(--wall);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 8px 9px;
+  }
+  .legend-head {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    font-size: 11px;
+    margin-bottom: 3px;
+  }
+  .swatch {
+    width: 9px;
+    height: 9px;
+    border-radius: 2px;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  .legend-desc {
+    color: var(--muted);
+    font-size: 10px;
+    line-height: 1.35;
+  }
+  .split-panels {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .surface-dark {
+    background: #07111b;
+    color: #d9e4ec;
+    border: 1px solid #1e3346;
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .surface-light {
+    background: #fbfbf7;
+    color: #10202e;
+    border: 1px solid #d8d4c3;
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .panel-title {
+    font-size: 10.5px;
+    font-weight: 600;
+    margin-bottom: 9px;
+    opacity: 0.85;
+  }
+  .scale-row {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .scale-row:last-child { margin-bottom: 0; }
+  .scale-tag {
+    width: 38px;
+    flex-shrink: 0;
+    font-size: 10.5px;
+    font-weight: 600;
+    opacity: 0.75;
+  }
+  .icon-pair {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .divider-v {
+    width: 1px;
+    height: 22px;
+    background: currentColor;
+    opacity: 0.22;
+    margin: 0 2px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--wall);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  th, td {
+    padding: 6px 8px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: middle;
+  }
+  th {
+    font-size: 10.5px;
+    font-weight: 600;
+    color: var(--muted);
+    background: var(--surface);
+  }
+  tr:last-child td { border-bottom: none; }
+  .face-id { font-weight: 600; font-size: 11px; }
+  .face-meta { color: var(--muted); font-size: 10px; }
+  .cell-icons {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  img.bot-svg, canvas.bot-frozen {
+    display: inline-block;
+    vertical-align: middle;
+    flex-shrink: 0;
+  }
+  .cat-header td {
+    background: var(--surface);
+    color: var(--pricke);
+    font-weight: 600;
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 5px 8px;
+  }
+  footer {
+    margin-top: 20px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 10.5px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  body.preview-mode .controls { display: none; }
+  @media (max-width: 1180px) {
+    .legend-grid { grid-template-columns: repeat(3, 1fr); }
+    .split-panels { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>shoalmark · 9-state canonical bot face animations</h1>
+    <div class="sub">
+      31 bot faces (7 app · 22 seat · 2 ecosystem) × 9 canonical states (shoalmark/org design/bot-icon-sets/README.md) × 2 themes = 558 standalone SVGs.
+      Board stays static (design-guide.md §2.8); animations are for native Hail apps, screencasts, and active status surfaces.
+    </div>
+  </div>
+  <div>
+    <span class="badge badge-pricke">rounded-square bot tile</span>
+    <span class="badge badge-pink">#ee92d4 wperson</span>
+    <span class="badge badge-mint">#4fd1a1 done</span>
+  </div>
+</header>
+
+<div class="controls" id="controls">
+  <div class="ctrl-group">
+    <span class="ctrl-label">Theme</span>
+    <button data-theme-btn="dark" class="active">Dark</button>
+    <button data-theme-btn="light">Light</button>
+  </div>
+  <div class="ctrl-group">
+    <span class="ctrl-label">Size</span>
+    <button data-size-btn="16">16 px</button>
+    <button data-size-btn="24">24 px</button>
+    <button data-size-btn="32" class="active">32 px</button>
+    <button data-size-btn="64">64 px</button>
+  </div>
+  <div class="ctrl-group">
+    <span class="ctrl-label">State</span>
+    <button data-state-btn="all" class="active">All 9</button>
+    <button data-state-btn="rest">rest</button>
+    <button data-state-btn="wperson">wperson</button>
+    <button data-state-btn="wbot">wbot</button>
+    <button data-state-btn="waking">waking</button>
+    <button data-state-btn="working">working</button>
+    <button data-state-btn="done">done</button>
+    <button data-state-btn="unknown">unknown</button>
+    <button data-state-btn="asleep">asleep</button>
+    <button data-state-btn="declined">declined</button>
+  </div>
+  <div class="ctrl-group">
+    <span class="ctrl-label">Motion</span>
+    <button id="toggle-pause">Pause / Reduced Motion</button>
+  </div>
+</div>
+
+<section>
+  <h2>1. Canonical 9-state motion &amp; cue grammar (IBM Plex Mono · zero gradients/glow/shadow · rounded-square intact)</h2>
+  <div class="legend-grid">
+    <div class="legend-card"><div class="legend-head"><span class="swatch" style="background:#bccd8f"></span>rest</div><div class="legend-desc">5.2 s · crisp blink at 92.5%; steady tile.</div></div>
+    <div class="legend-card"><div class="legend-head"><span class="swatch" style="background:#ee92d4"></span>wperson</div><div class="legend-desc">2.4 s · #ee92d4 ! badge + rim pulse + poise.</div></div>
+    <div class="legend-card"><div class="legend-head"><span class="swatch" style="background:#d9e4ec"></span>wbot</div><div class="legend-desc">2.8 s · side glance + ··· peer dots badge.</div></div>
+    <div class="legend-card"><div class="legend-head"><span class="swatch" style="background:#9aae57"></span>waking</div><div class="legend-desc">2.0 s · widened eyes + 3 wake rays (.wk).</div></div>
+    <div class="legend-card"><div class="legend-head"><span class="swatch" style="background:#bccd8f"></span>working</div><div class="legend-desc">1.8 s · narrowed scan + 3-tick top bar.</div></div>
+    <div class="legend-card"><div class="legend-head"><span class="swatch" style="background:#4fd1a1"></span>done</div><div class="legend-desc">0.55 s · #4fd1a1 ✓ draw-in &amp; hold steady.</div></div>
+    <div class="legend-card"><div class="legend-head"><span class="swatch" style="background:#8ea3b5"></span>unknown</div><div class="legend-desc">3.2 s · dimmed head + dashed rim + ? badge.</div></div>
+    <div class="legend-card"><div class="legend-head"><span class="swatch" style="background:#5b83a3"></span>asleep</div><div class="legend-desc">3.8 s · closed eyes + calm breath + z/z.</div></div>
+    <div class="legend-card"><div class="legend-head"><span class="swatch" style="background:#d9534f"></span>declined</div><div class="legend-desc">2.6 s · 0.36 s jolt + steady #d9534f — badge.</div></div>
+  </div>
+</section>
+
+<section>
+  <h2>2. Shape distinction check: round #f1e1b0 human sand-disc vs. all 9 canonical bot states (16 / 24 / 32 / 64 px)</h2>
+  <div class="split-panels">
+    <div class="surface-dark" id="scale-dark"></div>
+    <div class="surface-light" id="scale-light"></div>
+  </div>
+</section>
+
+<section>
+  <h2>3. Full 31-face × 9-state canonical matrix (32 px + 16 px micro-check)</h2>
+  <table id="matrix-table">
+    <thead>
+      <tr>
+        <th style="width:185px">Face</th>
+        <th data-col="rest">rest</th>
+        <th data-col="wperson">wperson</th>
+        <th data-col="wbot">wbot</th>
+        <th data-col="waking">waking</th>
+        <th data-col="working">working</th>
+        <th data-col="done">done</th>
+        <th data-col="unknown">unknown</th>
+        <th data-col="asleep">asleep</th>
+        <th data-col="declined">declined</th>
+      </tr>
+    </thead>
+    <tbody id="matrix-body"></tbody>
+  </table>
+</section>
+
+<footer>
+  <div>Attribution: Go gopher design by Renee French, licensed under CC BY 4.0. Python mark uses brighter #4B8BBE on dark.</div>
+  <div>shoalmark.tools · handles only · IBM Plex Mono · prefers-reduced-motion in all 558 SVGs</div>
+</footer>
+
+<script>
+const FACES = [{"id":"app-planner","name":"planner app","category":"apps","kind":"planner","accent":"#bccd8f","tileLight":"#f2f5e8"},{"id":"app-builder","name":"builder app","category":"apps","kind":"builder","accent":"#bccd8f","tileLight":"#f2f5e8"},{"id":"app-reviewer","name":"reviewer app","category":"apps","kind":"reviewer","accent":"#bccd8f","tileLight":"#f2f5e8"},{"id":"app-research","name":"research app","category":"apps","kind":"research","accent":"#bccd8f","tileLight":"#f2f5e8"},{"id":"app-go-to-market","name":"go-to-market app","category":"apps","kind":"go-to-market","accent":"#bccd8f","tileLight":"#f2f5e8"},{"id":"app-designer","name":"designer app","category":"apps","kind":"designer","accent":"#bccd8f","tileLight":"#f2f5e8"},{"id":"app-auditor","name":"auditor app","category":"apps","kind":"auditor","accent":"#bccd8f","tileLight":"#f2f5e8"},{"id":"org.coordinator","name":"Berthy","category":"seats","kind":"coordinator","accent":"#e3a06b","tileLight":"#f8eee3"},{"id":"org.oracle","name":"Oracle","category":"seats","kind":"oracle","accent":"#a593d6","tileLight":"#efecf2"},{"id":"audit.auditor","name":"Rappa","category":"seats","kind":"auditor","accent":"#8d9aa6","tileLight":"#ecedec"},{"id":"rust.planner","name":"Capt. Mike","category":"seats","kind":"planner","accent":"#e0897f","tileLight":"#f7ebe6"},{"id":"rust.builder","name":"Ferro","category":"seats","kind":"builder","accent":"#dcc27a","tileLight":"#f7f3e6"},{"id":"rust.reviewer","name":"Rook","category":"seats","kind":"reviewer","accent":"#7cc3ad","tileLight":"#e9f3ed"},{"id":"org.designer","name":"Forma","category":"seats","kind":"designer","accent":"#8eafdc","tileLight":"#ecf0f3"},{"id":"tool.planner","name":"Capt. Pype","category":"seats","kind":"planner","accent":"#7cc3ad","tileLight":"#e9f3ed"},{"id":"tool.builder","name":"Bob","category":"seats","kind":"builder","accent":"#8eafdc","tileLight":"#ecf0f3"},{"id":"brand-comms.planner","name":"Capt. Kern","category":"seats","kind":"planner","accent":"#a593d6","tileLight":"#efecf2"},{"id":"brand-comms.designer","name":"Hue","category":"seats","kind":"designer","accent":"#dcc27a","tileLight":"#f7f3e6"},{"id":"brand-comms.go-to-market","name":"Ink","category":"seats","kind":"go-to-market","accent":"#4fd1a1","tileLight":"#e3f5eb"},{"id":"brand-comms.reviewer","name":"Steffen","category":"seats","kind":"reviewer","accent":"#7cc3ad","tileLight":"#e9f3ed"},{"id":"brand-comms.research","name":"brand-comms.research","category":"seats","kind":"research","accent":"#c99bc2","tileLight":"#f4eef0"},{"id":"brand-comms.translator","name":"brand-comms.translator","category":"seats","kind":"translator","accent":"#8db8d8","tileLight":"#ecf2f3"},{"id":"org.reviewer","name":"org.reviewer","category":"seats","kind":"reviewer","accent":"#e3a06b","tileLight":"#f8eee3"},{"id":"org.research","name":"org.research","category":"seats","kind":"research","accent":"#7cc3ad","tileLight":"#e9f3ed"},{"id":"org.go-to-market","name":"org.go-to-market","category":"seats","kind":"go-to-market","accent":"#dcc27a","tileLight":"#f7f3e6"},{"id":"org.data","name":"Lighthouse Keeper","category":"seats","kind":"data","accent":"#8eafdc","tileLight":"#ecf0f3"},{"id":"tool.reviewer","name":"tool.reviewer","category":"seats","kind":"reviewer","accent":"#a593d6","tileLight":"#efecf2"},{"id":"tool.designer","name":"tool.designer","category":"seats","kind":"designer","accent":"#e0897f","tileLight":"#f7ebe6"},{"id":"rust.designer","name":"rust.designer","category":"seats","kind":"designer","accent":"#e3a06b","tileLight":"#f8eee3"},{"id":"go","name":"Go gopher","category":"ecosystem","kind":"ecosystem","accent":"#00ADD8","tileLight":"#d8f0f3"},{"id":"python","name":"Python","category":"ecosystem","kind":"ecosystem","accent":"#4B8BBE","tileLight":"#e2ebef"}];
+const STATES = ["rest", "wperson", "wbot", "waking", "working", "done", "unknown", "asleep", "declined"];
+const SIZES = [16, 24, 32, 64];
+
+let currentTheme = "dark";
+let currentSize = 32;
+let currentState = "all";
+let isPaused = false;
+
+function humanDiscSvg(size, isFounder, isDark) {
+  const ring = isDark ? "#05090d" : "#fbfbf7";
+  const seal = isFounder ? '<circle cx="48" cy="48" r="10" fill="#526214" stroke="' + ring + '" stroke-width="3"/>' : '';
+  return '<svg width="' + size + '" height="' + size + '" viewBox="0 0 64 64" aria-label="human sand-disc">' +
+    '<circle cx="32" cy="32" r="27" fill="#f1e1b0" stroke="' + (isDark ? 'none' : '#c9b47c') + '" stroke-width="2"/>' +
+    '<circle cx="32" cy="24" r="9" fill="#10202e"/>' +
+    '<path d="M16 48c2-9 9-13 16-13s14 4 16 13" fill="#10202e"/>' +
+    seal + '</svg>';
+}
+
+function imgTag(theme, state, face, size) {
+  const src = "svg/" + theme + "/" + state + "/" + face.category + "/" + face.id + ".svg";
+  return '<img class="bot-svg" src="' + src + '" width="' + size + '" height="' + size + '" alt="' + face.id + ' ' + state + '" loading="eager"/>';
+}
+
+function renderScalePanels() {
+  // Show all 9 states across representative faces (apps, brand-comms Grok Bots, seats, go, python)
+  const sample = [
+    { face: FACES.find(f => f.id === "app-planner"), state: "rest" },
+    { face: FACES.find(f => f.id === "brand-comms.planner"), state: "wperson" },
+    { face: FACES.find(f => f.id === "brand-comms.designer"), state: "wbot" },
+    { face: FACES.find(f => f.id === "brand-comms.go-to-market"), state: "waking" },
+    { face: FACES.find(f => f.id === "brand-comms.reviewer"), state: "working" },
+    { face: FACES.find(f => f.id === "org.oracle"), state: "done" },
+    { face: FACES.find(f => f.id === "audit.auditor"), state: "unknown" },
+    { face: FACES.find(f => f.id === "go"), state: "asleep" },
+    { face: FACES.find(f => f.id === "python"), state: "declined" },
+  ];
+
+  for (const theme of ["dark", "light"]) {
+    const el = document.getElementById("scale-" + theme);
+    const label = theme === "dark" ? "Dark surface (#07111b · night tile #15293d · all 9 states)" : "Light surface (#fbfbf7 ground · soft tinted tiles · all 9 states)";
+    let out = '<div class="panel-title">' + label + '</div>';
+    for (const sz of SIZES) {
+      out += '<div class="scale-row"><span class="scale-tag">' + sz + ' px</span><div class="icon-pair">';
+      out += humanDiscSvg(sz, true, theme === "dark");
+      out += '<span class="divider-v"></span>';
+      sample.forEach((s) => {
+        out += imgTag(theme, s.state, s.face, sz);
+      });
+      out += '</div></div>';
+    }
+    el.innerHTML = out;
+  }
+}
+
+function renderMatrix() {
+  const tbody = document.getElementById("matrix-body");
+  const groups = [
+    { key: "apps", label: "apps (7)" },
+    { key: "seats", label: "seats (22)" },
+    { key: "ecosystem", label: "ecosystem (2)" }
+  ];
+
+  document.querySelectorAll("th[data-col]").forEach(th => {
+    const col = th.getAttribute("data-col");
+    th.style.display = (currentState === "all" || currentState === col) ? "" : "none";
+  });
+
+  let rows = "";
+  for (const g of groups) {
+    const list = FACES.filter(f => f.category === g.key);
+    const colSpan = currentState === "all" ? 10 : 2;
+    rows += '<tr class="cat-header"><td colspan="' + colSpan + '">' + g.label + '</td></tr>';
+    for (const f of list) {
+      rows += '<tr><td><div class="face-id">' + f.id + '</div><div class="face-meta">' + f.name + ' · ' + f.kind + '</div></td>';
+      for (const st of STATES) {
+        if (currentState !== "all" && currentState !== st) continue;
+        const showMicro = currentSize >= 32;
+        rows += '<td><div class="cell-icons">' +
+          imgTag(currentTheme, st, f, currentSize) +
+          (showMicro ? imgTag(currentTheme, st, f, 16) : '') +
+          '</div></td>';
+      }
+      rows += '</tr>';
+    }
+  }
+  tbody.innerHTML = rows;
+  if (isPaused) freezeAllImages();
+}
+
+function freezeAllImages() {
+  document.querySelectorAll("img.bot-svg").forEach(img => {
+    const draw = () => {
+      const c = document.createElement("canvas");
+      const w = Number(img.getAttribute("width")) || 32;
+      const h = Number(img.getAttribute("height")) || 32;
+      c.width = w * 2;
+      c.height = h * 2;
+      c.style.width = w + "px";
+      c.style.height = h + "px";
+      c.className = "bot-frozen";
+      const ctx = c.getContext("2d");
+      ctx.drawImage(img, 0, 0, c.width, c.height);
+      img.replaceWith(c);
+    };
+    if (img.complete && img.naturalWidth > 0) draw();
+    else img.addEventListener("load", draw, { once: true });
+  });
+}
+
+document.querySelectorAll("[data-theme-btn]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    currentTheme = btn.getAttribute("data-theme-btn");
+    document.documentElement.setAttribute("data-theme", currentTheme);
+    document.querySelectorAll("[data-theme-btn]").forEach(b => b.classList.toggle("active", b === btn));
+    renderMatrix();
+  });
+});
+
+document.querySelectorAll("[data-size-btn]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    currentSize = Number(btn.getAttribute("data-size-btn"));
+    document.querySelectorAll("[data-size-btn]").forEach(b => b.classList.toggle("active", b === btn));
+    renderMatrix();
+  });
+});
+
+document.querySelectorAll("[data-state-btn]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    currentState = btn.getAttribute("data-state-btn");
+    document.querySelectorAll("[data-state-btn]").forEach(b => b.classList.toggle("active", b === btn));
+    renderMatrix();
+  });
+});
+
+document.getElementById("toggle-pause").addEventListener("click", (e) => {
+  isPaused = !isPaused;
+  e.target.classList.toggle("active", isPaused);
+  e.target.textContent = isPaused ? "Resume Motion" : "Pause / Reduced Motion";
+  renderScalePanels();
+  renderMatrix();
+});
+
+const params = new URLSearchParams(location.search);
+if (params.get("preview") === "1") document.body.classList.add("preview-mode");
+if (params.get("theme") === "light") {
+  currentTheme = "light";
+  document.documentElement.setAttribute("data-theme", "light");
+}
+if (params.get("size")) currentSize = Number(params.get("size"));
+
+renderScalePanels();
+renderMatrix();
+</script>
+</body>
+</html>
