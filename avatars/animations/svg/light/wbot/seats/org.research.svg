@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" data-bot="org.research" data-state="wbot" data-theme="light"><title>org.research · wbot (light)</title><desc>The org.research seat: vertical pill head in teal-mint on a square night tile.</desc><style>
+.sm-badge-text { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-weight: 600; }
+.sm-eyes { animation: sm-glance 2.8s ease-in-out infinite; }
+.sm-dot-1 { animation: sm-dot 1.8s ease-in-out infinite; }
+.sm-dot-2 { animation: sm-dot 1.8s ease-in-out 0.25s infinite; }
+.sm-dot-3 { animation: sm-dot 1.8s ease-in-out 0.5s infinite; }
+@keyframes sm-glance { 0%, 100% { transform: translateX(0.59px); } 50% { transform: translateX(0.95px); } }
+@keyframes sm-dot { 0%, 100% { opacity: 0.3; } 45% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .sm-head, .sm-eyes, .sm-eye, .sm-tile, .sm-cue, .sm-tick-1, .sm-tick-2, .sm-tick-3, .sm-dot-1, .sm-dot-2, .sm-dot-3, .sm-ray, .sm-z1, .sm-z2, .sm-check { animation: none !important; }
+  .sm-check { stroke-dashoffset: 0 !important; }
+  .sm-tick-1, .sm-tick-3, .sm-dot-1, .sm-dot-3 { opacity: 0.4 !important; }
+  .sm-tick-2, .sm-dot-2, .sm-ray, .sm-cue { opacity: 0.95 !important; }
+  .sm-z1 { opacity: 0.9 !important; } .sm-z2 { opacity: 0.55 !important; }
+}
+</style><rect class="sm-tile" x="56" y="56" width="912" height="912" rx="184" fill="#e9f3ed" stroke="#10202e" stroke-width="24" stroke-opacity="0.42"/><g class="sm-head"><g transform="translate(112 112) scale(20)"><rect x="10.0" y="5.8" width="20.0" height="28.4" rx="10.0" fill="#7cc3ad"/><g class="sm-eyes"><rect class="sm-eye" x="14.1" y="17.2" width="3.5" height="5.8" rx="1.75" fill="#10202e"/><rect class="sm-eye" x="22.4" y="17.2" width="3.5" height="5.8" rx="1.75" fill="#10202e"/></g></g></g><g class="sm-cue" aria-hidden="true"><rect x="754" y="114" width="156" height="156" rx="40" fill="#10202e"/><rect class="sm-dot-1" x="782" y="180" width="24" height="24" rx="6" fill="#fbfbf7"/><rect class="sm-dot-2" x="820" y="180" width="24" height="24" rx="6" fill="#fbfbf7"/><rect class="sm-dot-3" x="858" y="180" width="24" height="24" rx="6" fill="#fbfbf7"/></g></svg>

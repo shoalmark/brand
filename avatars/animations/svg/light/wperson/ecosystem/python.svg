@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" data-bot="python" data-state="wperson" data-theme="light"><title>Python · ecosystem · wperson (light)</title><desc>Python geometric bot face using brighter #4B8BBE on dark with restrained gold accent on a square night tile.</desc><style>
+.sm-badge-text { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-weight: 600; }
+.sm-head { animation: sm-poise 2.4s ease-in-out infinite; }
+.sm-eye { transform-box: fill-box; transform-origin: center; transform: scale(1.06); }
+.sm-cue { animation: sm-beacon 2.4s ease-in-out infinite; }
+.sm-tile { animation: sm-rim-wait 2.4s ease-in-out infinite; }
+@keyframes sm-poise { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-14px); } }
+@keyframes sm-beacon { 0%, 100% { opacity: 0.68; } 50% { opacity: 1; } }
+@keyframes sm-rim-wait { 0%, 100% { stroke-opacity: 0.68; } 50% { stroke-opacity: 0.98; } }
+@media (prefers-reduced-motion: reduce) {
+  .sm-head, .sm-eyes, .sm-eye, .sm-tile, .sm-cue, .sm-tick-1, .sm-tick-2, .sm-tick-3, .sm-dot-1, .sm-dot-2, .sm-dot-3, .sm-ray, .sm-z1, .sm-z2, .sm-check { animation: none !important; }
+  .sm-check { stroke-dashoffset: 0 !important; }
+  .sm-tick-1, .sm-tick-3, .sm-dot-1, .sm-dot-3 { opacity: 0.4 !important; }
+  .sm-tick-2, .sm-dot-2, .sm-ray, .sm-cue { opacity: 0.95 !important; }
+  .sm-z1 { opacity: 0.9 !important; } .sm-z2 { opacity: 0.55 !important; }
+}
+</style><rect class="sm-tile" x="56" y="56" width="912" height="912" rx="184" fill="#e2ebef" stroke="#ee92d4" stroke-width="24" stroke-opacity="0.85"/><g class="sm-head"><g><path d="M356 236h256c64 0 116 52 116 116v118c0 54-44 98-98 98H422c-64 0-116 52-116 116v28h-62c-54 0-98-44-98-98V420c0-102 82-184 184-184h26Z" fill="#4B8BBE"/><path d="M668 788H412c-64 0-116-52-116-116V554c0-54 44-98 98-98h208c64 0 116-52 116-116v-28h62c54 0 98 44 98 98v194c0 102-82 184-184 184h-26Z" fill="#e5c86b"/><g class="sm-eyes"><rect class="sm-eye" x="404" y="346" width="58" height="108" rx="29" fill="#fbfbf7"/><rect class="sm-eye" x="526" y="346" width="58" height="108" rx="29" fill="#fbfbf7"/></g><circle cx="614" cy="684" r="30" fill="#10202e"/></g></g><g class="sm-cue" aria-hidden="true"><rect x="754" y="114" width="156" height="156" rx="40" fill="#ee92d4"/><text class="sm-badge-text" x="832" y="232" text-anchor="middle" font-size="112" fill="#10202e">!</text></g></svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" data-bot="python" data-state="working" data-theme="dark"><title>Python · ecosystem · working (dark)</title><desc>Python geometric bot face using brighter #4B8BBE on dark with restrained gold accent on a square night tile.</desc><style>
+.sm-badge-text { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-weight: 600; }
+.sm-eye { transform-box: fill-box; transform-origin: center; transform: scaleY(0.72); }
+.sm-eyes { animation: sm-scan 1.8s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
+.sm-head { animation: sm-cadence 1.8s ease-in-out infinite alternate; }
+.sm-tick-1 { animation: sm-tick 1.8s steps(1, end) infinite; }
+.sm-tick-2 { animation: sm-tick 1.8s steps(1, end) 0.3s infinite; }
+.sm-tick-3 { animation: sm-tick 1.8s steps(1, end) 0.6s infinite; }
+@keyframes sm-scan { 0%, 100% { transform: translateX(0px); } 22%, 34% { transform: translateX(18px); } 66%, 78% { transform: translateX(-18px); } }
+@keyframes sm-cadence { from { transform: translateY(0px); } to { transform: translateY(-7px); } }
+@keyframes sm-tick { 0%, 33% { opacity: 1; } 34%, 100% { opacity: 0.24; } }
+@media (prefers-reduced-motion: reduce) {
+  .sm-head, .sm-eyes, .sm-eye, .sm-tile, .sm-cue, .sm-tick-1, .sm-tick-2, .sm-tick-3, .sm-dot-1, .sm-dot-2, .sm-dot-3, .sm-ray, .sm-z1, .sm-z2, .sm-check { animation: none !important; }
+  .sm-check { stroke-dashoffset: 0 !important; }
+  .sm-tick-1, .sm-tick-3, .sm-dot-1, .sm-dot-3 { opacity: 0.4 !important; }
+  .sm-tick-2, .sm-dot-2, .sm-ray, .sm-cue { opacity: 0.95 !important; }
+  .sm-z1 { opacity: 0.9 !important; } .sm-z2 { opacity: 0.55 !important; }
+}
+</style><rect class="sm-tile" x="56" y="56" width="912" height="912" rx="184" fill="#15293d" stroke="#4B8BBE" stroke-width="24" stroke-opacity="0.58"/><g class="sm-head"><g><path d="M356 236h256c64 0 116 52 116 116v118c0 54-44 98-98 98H422c-64 0-116 52-116 116v28h-62c-54 0-98-44-98-98V420c0-102 82-184 184-184h26Z" fill="#4B8BBE"/><path d="M668 788H412c-64 0-116-52-116-116V554c0-54 44-98 98-98h208c64 0 116-52 116-116v-28h62c54 0 98 44 98 98v194c0 102-82 184-184 184h-26Z" fill="#e5c86b"/><g class="sm-eyes"><rect class="sm-eye" x="404" y="346" width="58" height="108" rx="29" fill="#fbfbf7"/><rect class="sm-eye" x="526" y="346" width="58" height="108" rx="29" fill="#fbfbf7"/></g><circle cx="614" cy="684" r="30" fill="#10202e"/></g></g><g class="sm-cue" aria-hidden="true"><rect class="sm-tick-1" x="336" y="114" width="96" height="44" rx="14" fill="#bccd8f"/><rect class="sm-tick-2" x="464" y="114" width="96" height="44" rx="14" fill="#bccd8f"/><rect class="sm-tick-3" x="592" y="114" width="96" height="44" rx="14" fill="#bccd8f"/></g></svg>

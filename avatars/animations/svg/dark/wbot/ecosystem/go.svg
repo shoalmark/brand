@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" data-bot="go" data-state="wbot" data-theme="dark"><title>Go gopher · ecosystem · wbot (dark)</title><desc>Go gopher geometric bot face on a square night tile. Go gopher design by Renee French, licensed under CC BY 4.0.</desc><metadata>Go gopher designed by Renee French, licensed under Creative Commons Attribution 4.0 (CC BY 4.0).</metadata><style>
+.sm-badge-text { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-weight: 600; }
+.sm-eyes { animation: sm-glance 2.8s ease-in-out infinite; }
+.sm-dot-1 { animation: sm-dot 1.8s ease-in-out infinite; }
+.sm-dot-2 { animation: sm-dot 1.8s ease-in-out 0.25s infinite; }
+.sm-dot-3 { animation: sm-dot 1.8s ease-in-out 0.5s infinite; }
+@keyframes sm-glance { 0%, 100% { transform: translateX(11.70px); } 50% { transform: translateX(18.90px); } }
+@keyframes sm-dot { 0%, 100% { opacity: 0.3; } 45% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .sm-head, .sm-eyes, .sm-eye, .sm-tile, .sm-cue, .sm-tick-1, .sm-tick-2, .sm-tick-3, .sm-dot-1, .sm-dot-2, .sm-dot-3, .sm-ray, .sm-z1, .sm-z2, .sm-check { animation: none !important; }
+  .sm-check { stroke-dashoffset: 0 !important; }
+  .sm-tick-1, .sm-tick-3, .sm-dot-1, .sm-dot-3 { opacity: 0.4 !important; }
+  .sm-tick-2, .sm-dot-2, .sm-ray, .sm-cue { opacity: 0.95 !important; }
+  .sm-z1 { opacity: 0.9 !important; } .sm-z2 { opacity: 0.55 !important; }
+}
+</style><rect class="sm-tile" x="56" y="56" width="912" height="912" rx="184" fill="#15293d" stroke="#00ADD8" stroke-width="24" stroke-opacity="0.58"/><g class="sm-head"><g><circle cx="290" cy="300" r="78" fill="#00ADD8"/><circle cx="290" cy="300" r="38" fill="#15293d"/><circle cx="734" cy="300" r="78" fill="#00ADD8"/><circle cx="734" cy="300" r="38" fill="#15293d"/><rect x="242" y="256" width="540" height="536" rx="250" fill="#00ADD8"/><circle cx="404" cy="458" r="88" fill="#fbfbf7"/><circle cx="620" cy="458" r="88" fill="#fbfbf7"/><g class="sm-eyes"><circle class="sm-eye" cx="426" cy="458" r="36" fill="#10202e"/><circle class="sm-eye" cx="642" cy="458" r="36" fill="#10202e"/></g><rect x="468" y="592" width="88" height="72" rx="18" fill="#fbfbf7"/><rect x="432" y="544" width="160" height="76" rx="38" fill="#f1e1b0"/><ellipse cx="512" cy="552" rx="38" ry="26" fill="#10202e"/></g></g><g class="sm-cue" aria-hidden="true"><rect x="754" y="114" width="156" height="156" rx="40" fill="#d9e4ec"/><rect class="sm-dot-1" x="782" y="180" width="24" height="24" rx="6" fill="#0d1720"/><rect class="sm-dot-2" x="820" y="180" width="24" height="24" rx="6" fill="#0d1720"/><rect class="sm-dot-3" x="858" y="180" width="24" height="24" rx="6" fill="#0d1720"/></g></svg>

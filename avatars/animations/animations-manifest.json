@@ -1,0 +1,303 @@
+{
+  "version": 2,
+  "canonical_spec": "shoalmark/org design/bot-icon-sets/README.md",
+  "faces_count": 31,
+  "states": [
+    "rest",
+    "wperson",
+    "wbot",
+    "waking",
+    "working",
+    "done",
+    "unknown",
+    "asleep",
+    "declined"
+  ],
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "svg_count": 558,
+  "faces": [
+    {
+      "id": "app-planner",
+      "display_name": "planner app",
+      "category": "apps",
+      "kind": "planner",
+      "accent_colour": "#bccd8f",
+      "tile_dark": "#15293d",
+      "tile_light": "#f2f5e8"
+    },
+    {
+      "id": "app-builder",
+      "display_name": "builder app",
+      "category": "apps",
+      "kind": "builder",
+      "accent_colour": "#bccd8f",
+      "tile_dark": "#15293d",
+      "tile_light": "#f2f5e8"
+    },
+    {
+      "id": "app-reviewer",
+      "display_name": "reviewer app",
+      "category": "apps",
+      "kind": "reviewer",
+      "accent_colour": "#bccd8f",
+      "tile_dark": "#15293d",
+      "tile_light": "#f2f5e8"
+    },
+    {
+      "id": "app-research",
+      "display_name": "research app",
+      "category": "apps",
+      "kind": "research",
+      "accent_colour": "#bccd8f",
+      "tile_dark": "#15293d",
+      "tile_light": "#f2f5e8"
+    },
+    {
+      "id": "app-go-to-market",
+      "display_name": "go-to-market app",
+      "category": "apps",
+      "kind": "go-to-market",
+      "accent_colour": "#bccd8f",
+      "tile_dark": "#15293d",
+      "tile_light": "#f2f5e8"
+    },
+    {
+      "id": "app-designer",
+      "display_name": "designer app",
+      "category": "apps",
+      "kind": "designer",
+      "accent_colour": "#bccd8f",
+      "tile_dark": "#15293d",
+      "tile_light": "#f2f5e8"
+    },
+    {
+      "id": "app-auditor",
+      "display_name": "auditor app",
+      "category": "apps",
+      "kind": "auditor",
+      "accent_colour": "#bccd8f",
+      "tile_dark": "#15293d",
+      "tile_light": "#f2f5e8"
+    },
+    {
+      "id": "org.coordinator",
+      "display_name": "Berthy",
+      "category": "seats",
+      "kind": "coordinator",
+      "accent_colour": "#e3a06b",
+      "tile_dark": "#15293d",
+      "tile_light": "#f8eee3"
+    },
+    {
+      "id": "org.oracle",
+      "display_name": "Oracle",
+      "category": "seats",
+      "kind": "oracle",
+      "accent_colour": "#a593d6",
+      "tile_dark": "#15293d",
+      "tile_light": "#efecf2"
+    },
+    {
+      "id": "audit.auditor",
+      "display_name": "Rappa",
+      "category": "seats",
+      "kind": "auditor",
+      "accent_colour": "#8d9aa6",
+      "tile_dark": "#15293d",
+      "tile_light": "#ecedec"
+    },
+    {
+      "id": "rust.planner",
+      "display_name": "Capt. Mike",
+      "category": "seats",
+      "kind": "planner",
+      "accent_colour": "#e0897f",
+      "tile_dark": "#15293d",
+      "tile_light": "#f7ebe6"
+    },
+    {
+      "id": "rust.builder",
+      "display_name": "Ferro",
+      "category": "seats",
+      "kind": "builder",
+      "accent_colour": "#dcc27a",
+      "tile_dark": "#15293d",
+      "tile_light": "#f7f3e6"
+    },
+    {
+      "id": "rust.reviewer",
+      "display_name": "Rook",
+      "category": "seats",
+      "kind": "reviewer",
+      "accent_colour": "#7cc3ad",
+      "tile_dark": "#15293d",
+      "tile_light": "#e9f3ed"
+    },
+    {
+      "id": "org.designer",
+      "display_name": "Forma",
+      "category": "seats",
+      "kind": "designer",
+      "accent_colour": "#8eafdc",
+      "tile_dark": "#15293d",
+      "tile_light": "#ecf0f3"
+    },
+    {
+      "id": "tool.planner",
+      "display_name": "Capt. Pype",
+      "category": "seats",
+      "kind": "planner",
+      "accent_colour": "#7cc3ad",
+      "tile_dark": "#15293d",
+      "tile_light": "#e9f3ed"
+    },
+    {
+      "id": "tool.builder",
+      "display_name": "Bob",
+      "category": "seats",
+      "kind": "builder",
+      "accent_colour": "#8eafdc",
+      "tile_dark": "#15293d",
+      "tile_light": "#ecf0f3"
+    },
+    {
+      "id": "brand-comms.planner",
+      "display_name": "Capt. Kern",
+      "category": "seats",
+      "kind": "planner",
+      "accent_colour": "#a593d6",
+      "tile_dark": "#15293d",
+      "tile_light": "#efecf2"
+    },
+    {
+      "id": "brand-comms.designer",
+      "display_name": "Hue",
+      "category": "seats",
+      "kind": "designer",
+      "accent_colour": "#dcc27a",
+      "tile_dark": "#15293d",
+      "tile_light": "#f7f3e6"
+    },
+    {
+      "id": "brand-comms.go-to-market",
+      "display_name": "Ink",
+      "category": "seats",
+      "kind": "go-to-market",
+      "accent_colour": "#4fd1a1",
+      "tile_dark": "#15293d",
+      "tile_light": "#e3f5eb"
+    },
+    {
+      "id": "brand-comms.reviewer",
+      "display_name": "Steffen",
+      "category": "seats",
+      "kind": "reviewer",
+      "accent_colour": "#7cc3ad",
+      "tile_dark": "#15293d",
+      "tile_light": "#e9f3ed"
+    },
+    {
+      "id": "brand-comms.research",
+      "display_name": "brand-comms.research",
+      "category": "seats",
+      "kind": "research",
+      "accent_colour": "#c99bc2",
+      "tile_dark": "#15293d",
+      "tile_light": "#f4eef0"
+    },
+    {
+      "id": "brand-comms.translator",
+      "display_name": "brand-comms.translator",
+      "category": "seats",
+      "kind": "translator",
+      "accent_colour": "#8db8d8",
+      "tile_dark": "#15293d",
+      "tile_light": "#ecf2f3"
+    },
+    {
+      "id": "org.reviewer",
+      "display_name": "org.reviewer",
+      "category": "seats",
+      "kind": "reviewer",
+      "accent_colour": "#e3a06b",
+      "tile_dark": "#15293d",
+      "tile_light": "#f8eee3"
+    },
+    {
+      "id": "org.research",
+      "display_name": "org.research",
+      "category": "seats",
+      "kind": "research",
+      "accent_colour": "#7cc3ad",
+      "tile_dark": "#15293d",
+      "tile_light": "#e9f3ed"
+    },
+    {
+      "id": "org.go-to-market",
+      "display_name": "org.go-to-market",
+      "category": "seats",
+      "kind": "go-to-market",
+      "accent_colour": "#dcc27a",
+      "tile_dark": "#15293d",
+      "tile_light": "#f7f3e6"
+    },
+    {
+      "id": "org.data",
+      "display_name": "Lighthouse Keeper",
+      "category": "seats",
+      "kind": "data",
+      "accent_colour": "#8eafdc",
+      "tile_dark": "#15293d",
+      "tile_light": "#ecf0f3"
+    },
+    {
+      "id": "tool.reviewer",
+      "display_name": "tool.reviewer",
+      "category": "seats",
+      "kind": "reviewer",
+      "accent_colour": "#a593d6",
+      "tile_dark": "#15293d",
+      "tile_light": "#efecf2"
+    },
+    {
+      "id": "tool.designer",
+      "display_name": "tool.designer",
+      "category": "seats",
+      "kind": "designer",
+      "accent_colour": "#e0897f",
+      "tile_dark": "#15293d",
+      "tile_light": "#f7ebe6"
+    },
+    {
+      "id": "rust.designer",
+      "display_name": "rust.designer",
+      "category": "seats",
+      "kind": "designer",
+      "accent_colour": "#e3a06b",
+      "tile_dark": "#15293d",
+      "tile_light": "#f8eee3"
+    },
+    {
+      "id": "go",
+      "display_name": "Go gopher",
+      "category": "ecosystem",
+      "kind": "ecosystem",
+      "accent_colour": "#00ADD8",
+      "tile_dark": "#15293d",
+      "tile_light": "#d8f0f3",
+      "attribution": "Go gopher design by Renee French, licensed under CC BY 4.0."
+    },
+    {
+      "id": "python",
+      "display_name": "Python",
+      "category": "ecosystem",
+      "kind": "ecosystem",
+      "accent_colour": "#4B8BBE",
+      "tile_dark": "#15293d",
+      "tile_light": "#e2ebef"
+    }
+  ]
+}

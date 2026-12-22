@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" data-bot="tool.builder" data-state="waking" data-theme="light"><title>Bob · tool.builder · waking (light)</title><desc>Bob, the tool.builder seat: hexagon head in sky blue on a square night tile.</desc><style>
+.sm-badge-text { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-weight: 600; }
+.sm-eye { transform-box: fill-box; transform-origin: center; animation: sm-widen 2.0s ease-out infinite; }
+.sm-ray { animation: sm-wake 2.0s ease-out infinite; }
+@keyframes sm-widen { 0% { transform: scale(0.92); } 30%, 75% { transform: scale(1.16); } 100% { transform: scale(1.0); } }
+@keyframes sm-wake { 0% { opacity: 0.15; transform: translateY(8px); } 30%, 65% { opacity: 1; transform: translateY(0px); } 100% { opacity: 0.15; transform: translateY(4px); } }
+@media (prefers-reduced-motion: reduce) {
+  .sm-head, .sm-eyes, .sm-eye, .sm-tile, .sm-cue, .sm-tick-1, .sm-tick-2, .sm-tick-3, .sm-dot-1, .sm-dot-2, .sm-dot-3, .sm-ray, .sm-z1, .sm-z2, .sm-check { animation: none !important; }
+  .sm-check { stroke-dashoffset: 0 !important; }
+  .sm-tick-1, .sm-tick-3, .sm-dot-1, .sm-dot-3 { opacity: 0.4 !important; }
+  .sm-tick-2, .sm-dot-2, .sm-ray, .sm-cue { opacity: 0.95 !important; }
+  .sm-z1 { opacity: 0.9 !important; } .sm-z2 { opacity: 0.55 !important; }
+}
+</style><rect class="sm-tile" x="56" y="56" width="912" height="912" rx="184" fill="#ecf0f3" stroke="#526214" stroke-width="24" stroke-opacity="0.82"/><g class="sm-head"><g transform="translate(112 112) scale(20)"><path d="M17.5 6.8a5.0 5.0 0 0 1 5.0 0l8.6 5.0a5.0 5.0 0 0 1 2.5 4.3v7.8a5.0 5.0 0 0 1-2.5 4.3l-8.6 5.0a5.0 5.0 0 0 1-5.0 0l-8.6-5.0a5.0 5.0 0 0 1-2.5-4.3v-7.8a5.0 5.0 0 0 1 2.5-4.3Z" fill="#8eafdc"/><g class="sm-eyes"><rect class="sm-eye" x="14.1" y="17.2" width="3.5" height="5.8" rx="1.75" fill="#10202e"/><rect class="sm-eye" x="22.4" y="17.2" width="3.5" height="5.8" rx="1.75" fill="#10202e"/></g></g></g><g class="sm-cue sm-ray" aria-hidden="true" fill="none" stroke="#526214" stroke-width="28" stroke-linecap="round"><path d="M512 108v54M356 142l32 40M668 142l-32 40"/></g></svg>

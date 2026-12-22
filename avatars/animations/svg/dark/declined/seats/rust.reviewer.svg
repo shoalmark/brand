@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" data-bot="rust.reviewer" data-state="declined" data-theme="dark"><title>Rook · rust.reviewer · declined (dark)</title><desc>Rook, the rust.reviewer seat: drop head in teal-mint on a square night tile.</desc><style>
+.sm-badge-text { font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-weight: 600; }
+.sm-head { animation: sm-jolt 2.6s linear infinite; }
+.sm-eye { transform-box: fill-box; transform-origin: center; transform: scaleY(0.46); }
+@keyframes sm-jolt { 0%, 15%, 100% { transform: translateX(0px); } 2.5% { transform: translateX(-16px); } 5.5% { transform: translateX(14px); } 8.5% { transform: translateX(-9px); } 11.5% { transform: translateX(5px); } 14% { transform: translateX(0px); } }
+@media (prefers-reduced-motion: reduce) {
+  .sm-head, .sm-eyes, .sm-eye, .sm-tile, .sm-cue, .sm-tick-1, .sm-tick-2, .sm-tick-3, .sm-dot-1, .sm-dot-2, .sm-dot-3, .sm-ray, .sm-z1, .sm-z2, .sm-check { animation: none !important; }
+  .sm-check { stroke-dashoffset: 0 !important; }
+  .sm-tick-1, .sm-tick-3, .sm-dot-1, .sm-dot-3 { opacity: 0.4 !important; }
+  .sm-tick-2, .sm-dot-2, .sm-ray, .sm-cue { opacity: 0.95 !important; }
+  .sm-z1 { opacity: 0.9 !important; } .sm-z2 { opacity: 0.55 !important; }
+}
+</style><rect class="sm-tile" x="56" y="56" width="912" height="912" rx="184" fill="#15293d" stroke="#d9534f" stroke-width="24" stroke-opacity="0.88"/><g class="sm-head"><g transform="translate(112 112) scale(20)"><path d="M20 6.4c5.8 4.9 12.8 9.2 12.8 15.4a12.8 11.4 0 0 1-25.6 0C7.2 15.6 14.2 11.3 20 6.4Z" fill="#7cc3ad"/><g transform="translate(0 1.0)"><g class="sm-eyes"><rect class="sm-eye" x="14.1" y="17.2" width="3.5" height="5.8" rx="1.75" fill="#10202e"/><rect class="sm-eye" x="22.4" y="17.2" width="3.5" height="5.8" rx="1.75" fill="#10202e"/></g></g></g></g><g class="sm-cue" aria-hidden="true"><rect x="754" y="114" width="156" height="156" rx="40" fill="#d9534f"/><rect x="790" y="178" width="84" height="28" rx="10" fill="#fbfbf7"/></g></svg>
