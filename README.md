@@ -134,7 +134,7 @@ disc, ringed in ink.
 
 | Icon | Who it stands for |
 |---|---|
-| `person-owner` | the Owner, who signs: in glasses and a turtleneck |
+| `person-owner` | the Owner, who signs: plain shoulders marked with a sand diamond signet, and the fingerprint seal on the ring; in the app, the Owner's own photo where set, otherwise this mark |
 | `person-decider` | a decider: whose word counts in a scope, within grants the Owner signed |
 | `person-collaborator` | a collaborator, with a visitor's badge: who offers work |
 | `person-several` | several people at once |
