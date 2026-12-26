@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Tessa · apps.reviewer</title>
+  <desc>Calm, observant reviewer: the reviewers’ drop in petrol, one eye large behind a loupe. For paper: the same drawing with the 1 px ink hairline at 20 %.</desc>
+  <g id="head">
+    <g fill="none" stroke="#10202e" stroke-width="2" opacity=".2"><path d="M512 61.8C706.9 226.4 942 370.9 942 579.2A430 383 0 0 1 82 579.2C82 370.9 317.1 226.4 512 61.8Z" vector-effect="non-scaling-stroke"/></g>
+    <path d="M512 61.8C706.9 226.4 942 370.9 942 579.2A430 383 0 0 1 82 579.2C82 370.9 317.1 226.4 512 61.8Z" fill="#2797b5"/>
+    <rect x="344" y="640" width="80" height="216" rx="40" fill="#a6dbe8" transform="rotate(40 384 512)"/>
+    <circle cx="384" cy="512" r="192" fill="#a6dbe8"/>
+    <circle cx="384" cy="512" r="160" fill="#f1fafc"/>
+  </g>
+  <rect id="eye-left" x="318" y="414" width="132" height="196" rx="66" fill="#10202e"/>
+  <rect id="eye-right" x="640" y="432" width="112" height="172" rx="56" fill="#10202e"/>
+</svg>
