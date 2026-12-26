@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Capt. Helm · apps.planner</title>
+  <desc>Steady captain of the apps: the captains’ squircle and eyes, in helm blue over a level horizon.</desc>
+  <g id="head">
+    <path d="M512 74C820 74 950 204 950 512S820 950 512 950 74 820 74 512 204 74 512 74Z" fill="#5b8ff0"/>
+    <path d="M926.8 704C877.2 875 745.9 950 512 950C278.1 950 146.8 875 97.2 704Z" fill="#2f61c9"/>
+  </g>
+  <rect id="eye-left" x="311.4" y="416.8" width="119" height="197.2" rx="59.5" fill="#10202e"/>
+  <rect id="eye-right" x="593.6" y="416.8" width="119" height="197.2" rx="59.5" fill="#10202e"/>
+</svg>

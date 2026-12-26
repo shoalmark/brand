@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Kit · apps.builder</title>
+  <desc>Hands-on app builder: the builders’ hexagon folded into a box in three oranges, with a lid that closes over both sides. For paper: the same drawing with the 1 px ink hairline at 20 %.</desc>
+  <g id="head">
+    <g fill="none" stroke="#10202e" stroke-width="2" opacity=".2"><path d="M896 224.5L896 787Q896 839 846.5 854.9L569.1 943.7Q512 962 454.9 943.7L177.5 854.9Q128 839 128 787L128 224.5Z" vector-effect="non-scaling-stroke"/><path d="M454.9 79.3Q512 61 569.1 79.3L927.6 194.1Q960 204.5 960 238.5L960 246.5Q960 280.5 927.6 290.9L512 424L96.4 290.9Q64 280.5 64 246.5L64 238.5Q64 204.5 96.4 194.1Z" vector-effect="non-scaling-stroke"/></g>
+    <path d="M896 224.5L896 787Q896 839 846.5 854.9L569.1 943.7Q512 962 454.9 943.7L177.5 854.9Q128 839 128 787L128 224.5Z" fill="#ee8a45"/>
+    <path d="M512 224.5 896 224.5L896 787Q896 839 846.5 854.9L569.1 943.7Q540.6 952.8 512 952.8Z" fill="#d4702b"/>
+    <path d="M454.9 79.3Q512 61 569.1 79.3L927.6 194.1Q960 204.5 960 238.5L960 246.5Q960 280.5 927.6 290.9L512 424L96.4 290.9Q64 280.5 64 246.5L64 238.5Q64 204.5 96.4 194.1Z" fill="#f9ac6e"/>
+    <path d="M512 348L949.8 207.8Q960 219.4 960 238.5L960 246.5Q960 280.5 927.6 290.9L512 424Z" fill="#ec8c4a"/>
+    <path d="M454.9 79.3Q512 61 569.1 79.3L927.6 194.1Q941.8 198.7 949.8 207.8L512 348L74.2 207.8Q82.2 198.7 96.4 194.1Z" fill="#ffd4ab"/>
+  </g>
+  <rect id="eye-left" x="304" y="440" width="120" height="170" rx="60" fill="#10202e"/>
+  <rect id="eye-right" x="600" y="440" width="120" height="170" rx="60" fill="#10202e"/>
+</svg>
