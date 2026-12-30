@@ -9,13 +9,14 @@ be used is in [Using the marks](#using-the-marks).
 | Folder | Holds | Take it for |
 |---|---|---|
 | `mark/` | the Pricke alone, shoalmark's mark: a light version and a dark one (for light and for dark grounds), black and white, as SVG, and PNG at 64 to 1024 px; and a square tile, the green Pricke (`#bccd8f`) on the dark ground, at 512 and 1024 px; and `mark/small/`, the pixel Pricke drawn for 16 and 32 px, light (`#526214`) and green (`#bccd8f`), as SVG and PNG, with a sheet that compares it with the marks of today at those sizes | **a listing's square icon:** the tile. **An icon on your own ground:** the light mark on white and light pages, the dark mark on dark pages, or black or white |
-| `lockup/` | the Pricke with the wordmark *shoalmark*: a light version and a dark one, and in one colour, black or white, as SVG, and PNG 876 and 1606 px wide; and the hero lockups, `lockup-hero-light` and `lockup-hero-dark`, the lockup with the tagline *Give agents the work. Keep the decision.* under it, in Direction B, for light and for dark grounds, as SVG, and PNG 876 and 1606 px wide | **a page on white or light:** the light lockup. **A dark page:** the dark lockup. **Print in one colour:** black or white. **The hero lockup:** `lockup-hero-light` on light grounds, `lockup-hero-dark` on dark ones |
+| `lockup/` | the Pricke with the wordmark *shoalmark*: a light version and a dark one, and in one colour, black or white, as SVG, and PNG 876 and 1606 px wide; and the hero lockups, `lockup-hero-light` and `lockup-hero-dark`, the lockup with the three-beat claim *Give agents the work. Keep the decision. Enjoy what you accomplish together.* under it in a compact two-line layout (`1606 × 421` and `876 × 230`, displaying at `720 × 189` px or less), for light and for dark grounds, as outlined SVG and transparent PNG | **a page on white or light:** the light lockup. **A dark page:** the dark lockup. **Print in one colour:** black or white. **The hero lockup:** `lockup-hero-light` on light grounds, `lockup-hero-dark` on dark ones |
 | `wordmark/` | the word *shoalmark* alone, light and dark, and black and white, as SVG, and PNG 660 and 1210 px wide | as the lockup: light on light grounds, dark on dark ones |
+| `claim/` | the canonical three-beat claim lockups (`shoalmark-claim-dark`, `shoalmark-claim-light`) in four-line size B layout, as outlined SVG and 1× (`861 × 500`) and 2× (`1722 × 1000`) PNG | quoting the claim standalone on dark (`#0D1720`) or light (`#F8F4E3`) grounds |
 | `clearspace/` | `shoalmark-clearspace-and-sizes.png`, the clear space and the smallest sizes | see [Clear space and smallest sizes](#clear-space-and-smallest-sizes) |
 | `avatars/` | the bot faces: the seven app faces, one face for each agent seat, and the organisation's face, as SVG and PNG at 1024 px, and a sheet of all twenty | an avatar for an app, a seat or the organisation: see [The bot faces](#the-bot-faces) |
 | `people/` | the profile picture of @holgo99, the Owner, at 400, 800 and 1200 px; the five people icons, plain and lit, as SVG and as PNG at 20, 200 and 400 px for dark and light grounds, and a sheet of all five | the Owner's profile picture, and beside a quote or an article; the icons wherever a page shows people beside the bots: see [The profile picture](#the-profile-picture) and [The people icons](#the-people-icons) |
-| `social/` | the brand's and a founder's profile headers, a profile cover, the link preview and the repository card | see [Social images](#social-images) |
-| `fonts/` | the two open fonts the social SVGs name, Inter and IBM Plex Mono, with their licences | opening a social SVG with its type |
+| `social/` | the brand's and personal X headers, personal and company LinkedIn banners, safe-zone overlays, the link preview and the version-free repository card | see [Social images](#social-images) |
+| `fonts/` | Inter, IBM Plex Mono, and Adobe's official unmodified Source Serif 4 Variable `4.005R` TrueType pair (`.ttf`) and TrueType WOFF2 pair (`.ttf.woff2`), with their SIL OFL 1.1 licences | setting the claim or rendering web and app surfaces with the pinned fonts |
 
 The logo files are named `shoalmark-<part>-<variant>.<ext>`, for example `shoalmark-lockup-dark-1606.png`. Their SVGs
 need no font: the letters are outlines. `kit-contact-sheet.png` shows every logo file at a glance.
@@ -42,6 +43,16 @@ pink only for what waits for a person.
 | sand | `--sand` | `#f1e1b0` | quotes on the dark; the highlight on the paper |
 | help | `--help` | `#8fb9f3` | help and hints |
 
+### Three-beat claim colour modes (D62b)
+
+Every surface carrying the three-beat claim (*Give agents the work. Keep the decision. Enjoy what you accomplish together.*) uses these exact flat grounds and inks in both modes (minimum contrast 6 : 1; never put `#795611` on a dark ground):
+
+| Role | Dark mode | Light mode |
+|---|---|---|
+| Ground | `#0D1720` | `#F8F4E3` |
+| Opening (Inter 600, `-0.03 em`) | `#D9E4EC` | `#10202E` |
+| Closing (Source Serif 4 Variable, `wght` 475, `opsz` 24, `-0.015 em`, only *together.* in true italic) | `#F1E1B0` | `#795611` |
+
 ### The frozen tracker's colours
 
 These are the old shoalmark theme's light and dark tokens. They stay the frozen tracker's (tracker.shoalmark.tools),
@@ -63,8 +74,10 @@ For one colour, use black (`#1a1a1a`) on light grounds and white (`#ffffff`) on 
 **The wordmark's face** is IBM Plex Mono at weight 600, © 2017 IBM Corp., under the SIL Open Font License 1.1.
 - The logo SVGs carry it as outlines, so they need no font.
 - Its licence is in `OFL-IBM-Plex-Mono.txt` at this repository's root.
-- The SVGs in `social/` name their fonts, Inter and IBM Plex Mono, by path in `fonts/`, where their licences
-  (`LICENSE-sans.txt`, `LICENSE-mono.txt`, both the SIL Open Font License 1.1) stand beside them.
+- **The claim's closing sentence** uses **Source Serif 4 Variable**, release `4.005R`, © Adobe, under the SIL Open Font License 1.1 (`OFL-Source-Serif-4.txt` at this repository's root).
+- **Unmodified font rule:** `fonts/` ships Adobe's official, unmodified `4.005R` TrueType pair (`SourceSerif4Variable-Roman.ttf`, `SourceSerif4Variable-Italic.ttf`) and TrueType WOFF2 pair (`SourceSerif4Variable-Roman.ttf.woff2`, `SourceSerif4Variable-Italic.ttf.woff2`). Do not subset, convert, statically cut, or rename these files. Set both axes explicitly: `wght` 475 and `opsz` 24 fixed, letter spacing `-0.015 em`, with only *together.* (including its full stop) in true italic.
+- **Once per surface:** Source Serif 4 Variable appears at most once per surface, exclusively for the closing sentence of the claim. Keep opening lines in Inter 600 (size B: `0.875` of the closing size, `-0.03 em`) and quiet labels in IBM Plex Mono.
+- The SVGs in `lockup/`, `claim/`, and `social/` carry all letters as outlined paths, so they never fall back to another font; `fonts/` holds the unmodified fonts and licences (`LICENSE-sans.txt`, `LICENSE-mono.txt`, and root `OFL-Source-Serif-4.txt`).
 
 ## Writing the name
 
@@ -81,6 +94,7 @@ For one colour, use black (`#1a1a1a`) on light grounds and white (`#ffffff`) on 
 - **At 16 and 32 px,** use `mark/small/`: there the pixel Pricke is drawn on its own grid, one pixel to a unit at 16 px and two at 32 px, so every pixel lands whole.
 - **The Pricke is a 16-unit pixel drawing.** The large drawing's point sits on a half unit, so scale it by even multiples
   of its grid, as the mark's PNGs are; `mark/small/` keeps whole units.
+- **Claim lockups (`claim/`):** keep at least 56 px of flat ground margin at 1× (112 px at 2×) around the four-line claim block, or at least half the closing sentence's cap height on every side when scaling. Keep "accomplish together." on one line.
 
 ## Please don't
 
@@ -162,17 +176,17 @@ article about shoalmark, credited as @holgo99.
 
 ## Social images
 
-`social/` holds shoalmark's images for profiles and link previews, in Direction B: Forma's headers and cover, and
-Visual 5, the site's share card, as the link preview and the repository card. Each header's SVG is its source, and the
-PNG beside it is its export. Its own README gives the safe zones, the sources and the alt text.
+`social/` holds shoalmark's profile banners, safe-zone overlays, link preview and version-free repository card in the D62b three-beat claim palette. Every banner SVG uses outlined paths (no font fallback), and the PNG beside it is its raster export. See [`social/README.md`](social/README.md) for safe zones, sources and alt text.
 
 | Files | Size | Use |
 |---|---|---|
-| `header-brand.svg`, `-1500x500.png` | 1500 × 500 (3 : 1) | the brand's profile header, for shoalmark's own accounts |
-| `header-founder.svg`, `-1500x500.png` | 1500 × 500 (3 : 1) | a founder's profile header: no name and no handle in it |
-| `cover.svg`, `-1584x396.png` | 1584 × 396 (4 : 1) | a person's profile cover on a professional network |
+| `header-brand.svg`, `-1500x500.png` | 1500 × 500 (3 : 1) | shoalmark's X profile header (dark D62b) |
+| `header-founder.svg`, `-1500x500.png` | 1500 × 500 (3 : 1) | personal X profile header (light D62b, no name or handle) |
+| `cover.svg`, `-1584x396.png` | 1584 × 396 (4 : 1) | personal LinkedIn profile cover (light D62b) |
+| `cover-brand.svg`, `-1128x191.png`, `-2256x382.png` | 1128 × 191 and 2256 × 382 | shoalmark's LinkedIn company page banner (dark D62b) |
+| `safe-zones/*.png` | matching sizes | safe-zone overlays showing profile picture and crop exclusions |
 | `link-preview-1200x630.png` | 1200 × 630 | the site's link preview |
-| `repository-card-1200x630.png` | 1200 × 630 | a repository's social preview |
+| `repository-card-1200x630.png` | 1200 × 630 | version-free repository social preview |
 
 ## Describing shoalmark
 
@@ -185,4 +199,4 @@ other use, ask first. Using them must not suggest that shoalmark endorses, spons
 does, and no one may use the name shoalmark or the Pricke as their own product's name or logo.
 
 These terms cover the shoalmark name and its marks. The code licence of the shoalmark repositories, Apache-2.0 OR MIT,
-grants no rights to them; files that also live there keep the licence they carry there.
+grants no rights to them; files that are also kept there keep the licence they carry there.
